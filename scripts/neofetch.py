@@ -16,17 +16,12 @@ USER, HOST = "hamed", "github"
 INFO = [
     ("OS", "Med student who codes"),
     ("Host", "Tehran, Iran"),
-    ("Kernel", "Linux · GNOME on Wayland"),
-    ("Startup", [("Medalak", "hl"), (" · AI fact-checks for health claims", "")]),
-    ("Focus", "Linux · AI · Medical AI · tools for me"),
+    ("Kernel", "Linux · GNOME"),
+    ("Startup", [("Medalak", "hl"), (" · health fact-checks", "")]),
     ("Lang", [("Python", "hl"), ("  (a lot of it)", "cm")]),
-    ("Frameworks", "Django · PySide6 / Qt"),
-    ("AI / ML", "PyTorch · TensorFlow · Hugging Face"),
-    ("LLMs", "LangChain · vLLM · local models · APIs"),
-    ("Runtime", [("docker compose up -d", "hl"), ("  # for everything", "cm")]),
-    ("Infra", "Linux servers · PostgreSQL · SQLite · CI"),
-    ("Bots", "Telegram · Bot API + MTProto"),
-    ("Shell", "zsh"),
+    ("AI / ML", "PyTorch · Hugging Face · vLLM"),
+    ("Models", "CNNs · ViT · LLMs · embeddings"),
+    ("Runtime", [("docker compose up -d", "hl")]),
     ("Memory", "anatomy flashcards + man pages"),
 ]
 
@@ -93,13 +88,14 @@ THEMES = {
     ),
 }
 
-W, H = 860, 528
+W = 860
 CW, LH, FS = 8.4, 21, 14          # info column: char advance, line height, font size
 ACW, ALH, AFS = 7.6, 16.6, 12.6   # ascii art: char advance, line height, font size
 ART_X, INFO_X, KEY_COLS = 34, 360, 12
 TOP = 40                           # title bar height
 PROMPT_Y = TOP + 32
 ROW0 = PROMPT_Y + 30               # first info baseline
+H = ROW0 + (len(INFO) + 2) * LH + 90   # rows + colour blocks + final prompt
 
 
 def glyph_text(s, x0, y, cls="", cw=CW):
@@ -141,8 +137,8 @@ def build(theme):
     p = []
     p.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">')
     p.append('<title id="t">hamed@github — neofetch</title>')
-    p.append('<desc id="d">Hamed Rezaie: medical student in Tehran who codes. Linux, AI and medical AI; founder of Medalak. '
-             'Python, Django, PySide6, PyTorch, TensorFlow, Hugging Face, LangChain, vLLM, Docker. '
+    p.append('<desc id="d">Hamed Rezaie: med student in Tehran who codes; founder of Medalak. '
+             'Python, PyTorch, Hugging Face, vLLM; CNNs, ViT, LLMs and embedding models; Docker. '
              'Art: a boy with glasses behind a Surface Pro with a Bluetooth keyboard and mouse.</desc>')
     p.append(f"<style>{css}</style>")
     p.append(f'<defs><clipPath id="win"><rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14"/></clipPath></defs>')

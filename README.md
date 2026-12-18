@@ -21,6 +21,8 @@
 | Project | What it does |
 | --- | --- |
 | [**v-touchpad**](https://github.com/hammedrz/v-touchpad) | On-screen touchpad for Linux touchscreens |
+| [**surface-fan-control**](https://github.com/hammedrz/surface-fan-control) | Fan control for Microsoft Surface on Linux, from the GNOME top bar |
+| [**universal7880-lineage-24**](https://github.com/hammedrz/universal7880-lineage-24) | Unofficial LineageOS 24 (Android 17) for the Galaxy A5/A7 2017, in alpha |
 | [**inferssd-studio**](https://github.com/hammedrz/inferssd-studio) | Run and serve MoE models from your SSD |
 | [**url2tg**](https://github.com/hammedrz/url2tg) | Any URL to Telegram, up to 2 GB |
 | [**quicklaunch-ai**](https://github.com/hammedrz/quicklaunch-ai) | Spotlight-style AI launcher for Windows |

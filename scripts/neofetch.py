@@ -22,7 +22,6 @@ INFO = [
     ("AI / ML", "PyTorch · Hugging Face · vLLM"),
     ("Models", "CNNs · ViT · LLMs · embeddings"),
     ("Runtime", [("docker compose up -d", "hl")]),
-    ("Memory", "anatomy flashcards + man pages"),
 ]
 
 # A boy with glasses sitting behind a Surface Pro, seen slightly from the side:
